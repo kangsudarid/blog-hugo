@@ -13,7 +13,7 @@ Thank you for your interest in contributing to sudarblogger.web.id!
 
 We welcome guest bloggers to share their insights, expertise and unique perspectives with our readers. If you have a passion for writing and a knack for creating high-quality content, we invite you to become a part of our growing community of writers.
 
-Why Contribute to Sudarjurnalblog.web.id?
+Why Contribute to sudarblogger.com?
 Exposure: Reach a diverse audience of readers interested in a wide range of topics, including seo, make money online, growth, online business, digital marketing, etc.
 
 Establish Authority: Showcase your expertise and establish yourself as a thought leader in your field.
@@ -48,7 +48,7 @@ Before submitting your guest post, please adhere to the following guidelines:
 - Images: If you provide images, ensure they are high-quality and include appropriate attribution if necessary.
 
 ## Submission Process
-To submit your guest post, please email it to support@sudarblogger.com with the subject line: "Guest Post Submission - [Your Topic]". Attach your article as a Word document or Google Doc.
+To submit your guest post, please email it to admin@sudarblogger.com or terateinka@gmail.com with the subject line: "Guest Post Submission - [Your Topic]". Attach your article as a Word document or Google Doc.
 
 ## Review and Publication
 Our editorial team will review your submission for compliance with our guidelines. We will notify you of our decision within 1 business day.
