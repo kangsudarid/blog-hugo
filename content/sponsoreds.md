@@ -9,7 +9,7 @@ type: page
 image: ""
 description: "Apabila ingin mendapatkan backlink di blog sudar blogger bisa ikuti langkah - langkah berikut ini"
 ---
-Thank you for your interest in contributing to sudarblogger.web.id!
+Thank you for your interest in contributing to sudarblogger.com!
 
 We welcome guest bloggers to share their insights, expertise and unique perspectives with our readers. If you have a passion for writing and a knack for creating high-quality content, we invite you to become a part of our growing community of writers.
 
